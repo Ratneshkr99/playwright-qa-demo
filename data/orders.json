@@ -1,0 +1,8 @@
+[
+  { "id": "basic-single", "name": "Test User", "plan": "Basic", "quantity": "1", "expect": { "total": 100 } },
+  { "id": "plus-multiple", "name": "Test User", "plan": "Plus", "quantity": "3", "expect": { "total": 750 } },
+  { "id": "max-quantity", "name": "Test User", "plan": "Basic", "quantity": "10", "expect": { "total": 1000 } },
+  { "id": "over-max-quantity", "name": "Test User", "plan": "Basic", "quantity": "11", "expect": { "error": "Quantity must be 1 to 10" } },
+  { "id": "zero-quantity", "name": "Test User", "plan": "Plus", "quantity": "0", "expect": { "error": "Quantity must be 1 to 10" } },
+  { "id": "missing-name", "name": "", "plan": "Basic", "quantity": "1", "expect": { "error": "Name is required" } }
+]
